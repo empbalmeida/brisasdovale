@@ -1,67 +1,92 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Brisas do Vale | WhatsApp</title>
+  <meta name="theme-color" content="#ffffff">
+
+  <title>Tire suas dúvidas</title>
 
   <style>
     * {
+      margin: 0;
+      padding: 0;
       box-sizing: border-box;
     }
 
     body {
       font-family: Arial, sans-serif;
       background: #ffffff;
-      display: flex;
-      justify-content: center;
-      align-items: center;
       min-height: 100vh;
-      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
     }
 
     .container {
+      width: 100%;
+      max-width: 420px;
       text-align: center;
-      padding: 25px;
     }
 
-    h2 {
+    h1 {
       color: #222222;
-      font-size: 25px;
-      margin-bottom: 25px;
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 30px;
     }
 
-    a {
-      display: inline-block;
+    .whatsapp-button {
+      display: block;
+      width: 100%;
       background: #25D366;
-      color: white;
-      padding: 16px 28px;
-      border-radius: 8px;
+      color: #ffffff;
       text-decoration: none;
+      padding: 17px 20px;
+      border-radius: 8px;
+      font-size: 16px;
       font-weight: bold;
+      transition: background 0.2s ease;
     }
 
-    .assinatura {
+    .whatsapp-button:hover {
+      background: #1ebe5d;
+    }
+
+    .signature {
+      margin-top: 22px;
       color: #888888;
       font-size: 12px;
-      margin-top: 22px;
       line-height: 1.6;
     }
   </style>
 </head>
 
 <body>
-  <div class="container">
-    <h2>Tire suas dúvidas - Brisas do Vale</h2>
 
-    <a href="https://wa.me/5587981397150">
+  <main class="container">
+
+    <h1>Tire suas dúvidas</h1>
+
+    <a
+      class="whatsapp-button"
+      href="https://wa.me/5587981397150"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
       FALAR NO WHATSAPP
     </a>
 
-    <div class="assinatura">
+    <div class="signature">
       Beatriz Almeida<br>
       CRECI 21877
     </div>
-  </div>
+
+  </main>
+
 </body>
 </html>
+
+  
